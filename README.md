@@ -27,9 +27,9 @@ I built Deckwright to let players experiment freely while keeping an accurate co
 
 | A read-only example | A seven-card opening hand |
 | --- | --- |
-| [![The Wise Mothman with separate Commander checks and a playgroup point limit](docs/screenshots/read-only.jpg)](docs/screenshots/read-only.jpg) | [![A draw with three lands and 92 cards left in the library](docs/screenshots/seven.jpg)](docs/screenshots/seven.jpg) |
+| [![The Wise Mothman with black, green and blue mana symbols beside Sultai, plus separate Commander and playgroup checks](docs/screenshots/read-only.jpg)](docs/screenshots/read-only.jpg) | [![A draw with three lands and 92 cards left in the library](docs/screenshots/seven.jpg)](docs/screenshots/seven.jpg) |
 
-The **31/10** on this example comes from IFGMCS, one playgroup’s scoring rules. New Commander decks start without a points limit.
+The **31/10** on this example comes from IGFMCS, one playgroup’s scoring rules. New Commander decks start without a points limit.
 
 ### Build your own deck
 
