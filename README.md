@@ -35,8 +35,8 @@ The **31/10** on this example comes from IGFMCS, one playgroup’s scoring rules
 
 | [Start a blank deck](https://deckwright.cards/?guest=1&work=builder) | [Import a deck](https://deckwright.cards/?guest=1&work=builder&start=import) |
 | --- | --- |
-| [![An untitled Commander deck with zero cards and an Add cards button](docs/screenshots/blank-deck.jpg)](docs/screenshots/blank-deck.jpg) | [![Import options for photos, a link, a pasted list or a file](docs/screenshots/import-deck.jpg)](docs/screenshots/import-deck.jpg) |
-| Choose **Add cards** to start from scratch. | Choose **Paste a list**, enter one card per line, then select **Review cards** and **Save deck**. |
+| [![An untitled Commander deck with zero cards and an Add cards button](docs/screenshots/blank-deck.jpg)](docs/screenshots/blank-deck.jpg) | [![Import a deck from photos, a link, a pasted list, a file or the preconstructed deck library](docs/screenshots/import-deck.jpg)](docs/screenshots/import-deck.jpg) |
+| Choose **Add cards** to start from scratch. | Choose **Import precon**, search for **Mutant Menace** and select **Save private copy** to try a ready-made deck. |
 
 Saving a deck creates a plan. Record the cards you own separately in **Collection**. Guest decks stay in this browser, so export a backup before clearing site data.
 
