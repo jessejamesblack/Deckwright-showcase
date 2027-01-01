@@ -7,11 +7,11 @@
   <a href="#inside-deckwright">Screenshots</a>
 </p>
 
-Deckwright helps you answer a practical question before game night. **Which decks can I sleeve up without taking another one apart?** Plan a list, see which binders to pull from, and check what you still need to borrow or buy.
+A player can save dozens of deck lists and own just one copy of a card they all need. **Which decks can they build without taking another one apart?** Deckwright shows where each card is, which copies are available, and what the player still needs to borrow or buy.
 
 ## Inside Deckwright
 
-[Open The Wise Mothman example](https://deckwright.cards/?example=mothman) to explore this 100-card Commander deck. The [guest builder](https://deckwright.cards/?guest=1&work=builder) lets you edit the list and try an opening hand.
+**Take a one-minute tour.** Open the [guest builder](https://deckwright.cards/?guest=1&work=builder) in a fresh browser session. The sample deck has 37 lands, the cards that usually supply resources. In **Stats**, check the odds of drawing two to four lands. Then open **Playtest** and see how your first seven cards compare. No account or card collection required.
 
 [![Deck builder showing The Wise Mothman, separate Commander and IFGMCS checks, and cards grouped by type](docs/screenshots/deck-builder.jpg)](docs/screenshots/deck-builder.jpg)
 
@@ -23,6 +23,12 @@ Deckwright helps you answer a practical question before game night. **Which deck
 ## One Sol Ring, two decks
 
 Put Sol Ring in two Commander lists and record one copy in your binder. Both lists can use it in playtesting. When you reserve it for the first deck, **Build** shows the second deck where that copy is committed. Return it to bulk and it becomes available again. Both lists stay intact.
+
+### How the inventory model works
+
+Deckwright separates a planned list from the physical copies assigned to it. A name match can tell a player that another edition will work. A reservation tracks the actual printing and its location so the player can find it later. This distinction adds a confirmation step when building a deck, but lets players experiment freely without double-counting their collection.
+
+The React and TypeScript interface shares the same allocation logic with automated tests that run in Node.js. A key check is conservation of inventory. Moving a copy between a binder and a deck must leave the total number of owned copies unchanged.
 
 ## From decklist to game night
 
