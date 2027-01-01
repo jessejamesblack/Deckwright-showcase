@@ -40,6 +40,10 @@ The **31/10** on this example comes from IGFMCS, one playgroup’s scoring rules
 
 Saving a deck creates a plan. Record the cards you own separately in **Collection**. Guest decks stay in this browser, so export a backup before clearing site data.
 
+In the builder, the symbols beside **Sultai** show this deck’s three colors. The deck passes the Commander checks but exceeds the playgroup’s 10-point limit.
+
+[![The Wise Mothman deck builder showing black, green and blue mana symbols beside Sultai, separate Commander and IGFMCS checks, and cards grouped by type](docs/screenshots/deck-builder.jpg)](docs/screenshots/deck-builder.jpg)
+
 ## Architecture
 
 The React editor runs inventory checks and calculates opening-hand odds in the browser. Guests store drafts locally. Signed-in players can save to a private or shared workspace. Amazon Cognito issues the sign-in token, API Gateway validates it, and a Lambda function checks access to the selected workspace.
