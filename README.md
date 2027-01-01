@@ -39,6 +39,12 @@ Select the blue mana symbol in **My decks** or **Discover** to find decks that i
 | --- | --- |
 | [![My decks with Blue selected, showing The Wise Mothman in Sultai colors and Talrand in Mono-Blue](docs/screenshots/my-decks-filters.jpg)](docs/screenshots/my-decks-filters.jpg) | [![Discover with the blue mana symbol checked and two of three sample decks matching](docs/screenshots/discover-filters.jpg)](docs/screenshots/discover-filters.jpg) |
 
+In **Collection**, select the same blue mana symbol to answer two questions. **Which saved decks can I build?** shows how many cards you still need for each list. **Discover Commander decks** suggests new lists using the loose cards you have available.
+
+| Check saved decks | Explore new decks |
+| --- | --- |
+| [![Collection with Blue selected shows 64 cards still needed for Talrand and 93 for The Wise Mothman](docs/screenshots/collection-saved-filters.jpg)](docs/screenshots/collection-saved-filters.jpg) | [![Collection’s blue mana filter finds two commanders, The Wise Mothman and Talrand, and shows available cards for each suggested deck](docs/screenshots/collection-commander-filters.jpg)](docs/screenshots/collection-commander-filters.jpg) |
+
 ### Browse shared decks
 
 Open a deck in [Discover](https://deckwright.cards/?work=discover) to browse it without changing your own lists. As you scroll past the artwork, the top bar stays in place. Select **Discover** to return to the gallery or **My decks** to switch back to your lists.
