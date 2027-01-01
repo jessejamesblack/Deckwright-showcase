@@ -31,6 +31,14 @@ I built Deckwright to let players experiment freely while keeping an accurate co
 
 The **31/10** on this example comes from IGFMCS, one playgroup’s scoring rules. New Commander decks start without a points limit.
 
+### Browse shared decks
+
+Open a deck in [Discover](https://deckwright.cards/?work=discover) to browse it without changing your own lists. As you scroll past the artwork, the top bar stays in place. Select **Discover** to return to the gallery or **My decks** to switch back to your lists.
+
+| The Wise Mothman sample at the top | The same deck after scrolling |
+| --- | --- |
+| [![Read-only sample deck with Discover selected above the commander artwork and card list](docs/screenshots/discover-top.jpg)](docs/screenshots/discover-top.jpg) | [![The card list fills the screen beneath the pinned navigation, with Discover still selected](docs/screenshots/discover-scrolled.jpg)](docs/screenshots/discover-scrolled.jpg) |
+
 ### Build your own deck
 
 | [Start a blank deck](https://deckwright.cards/?guest=1&work=builder) | [Import a deck](https://deckwright.cards/?guest=1&work=builder&start=import) |
