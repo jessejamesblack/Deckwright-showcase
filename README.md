@@ -58,6 +58,11 @@ In the builder, the symbols beside **Sultai** show this deck’s three colors. T
 
 [![The Wise Mothman deck builder showing black, green and blue mana symbols beside Sultai, separate Commander and IGFMCS checks, and cards grouped by type](docs/screenshots/deck-builder.jpg)](docs/screenshots/deck-builder.jpg)
 
+| Deck Stats | Playtest |
+| --- | --- |
+| [![The Wise Mothman’s Sultai mana symbols above a chart showing a 74.8% chance of drawing two to four lands](docs/screenshots/deck-stats.jpg)](docs/screenshots/deck-stats.jpg) | [![The same Sultai deck in solo playtest with seven cards, one land and the option to draw a new hand](docs/screenshots/playtest.jpg)](docs/screenshots/playtest.jpg) |
+| Check how often the deck draws enough lands to get started. | This hand has just one land. Would you keep it or draw again? |
+
 ## Architecture
 
 The React editor runs inventory checks and calculates opening-hand odds in the browser. Guests store drafts locally. Signed-in players can save to a private or shared workspace. Amazon Cognito issues the sign-in token, API Gateway validates it, and a Lambda function checks access to the selected workspace.
