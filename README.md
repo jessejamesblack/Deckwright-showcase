@@ -2,7 +2,8 @@
 
 <p align="center">
   <strong>Engineering case study · Inventory tracking for physical card collections</strong><br>
-  <a href="https://deckwright.cards/?example=mothman">Explore the sample deck</a> ·
+  <a href="https://deckwright.cards/">Open Deckwright</a> ·
+  <a href="#inside-deckwright">One-minute demo</a> ·
   <a href="#architecture">Architecture</a> ·
   <a href="#engineering-decisions">Engineering decisions</a> ·
   <a href="#verification">Verification</a>
@@ -14,16 +15,30 @@ I built Deckwright to let players experiment freely while keeping an accurate co
 
 ## Inside Deckwright
 
-**One-minute demo.** Open [The Wise Mothman](https://deckwright.cards/?example=mothman) without an account. Expand **Deck stats & opening hands** and choose **Draw seven**. The deck has 37 lands, which supply resources. The odds of drawing two to four lands are **74.8%**. Try **Redraw seven** to compare a few hands with that prediction.
+[Open Deckwright](https://deckwright.cards/) without an account. Choose **Start a blank deck**, **Import a deck** or **Explore examples**. If you already have a guest deck in this browser, **Resume building** takes you back to it.
 
-The editor below shows the same list grouped by card type. To work on your own list, open the [guest builder](https://deckwright.cards/?guest=1&work=builder) and choose **Import deck**. New guests start with a blank deck. Export your work before clearing browser data.
+[![Deckwright homepage with three ways to start and a fan of cards](docs/screenshots/start.jpg)](docs/screenshots/start.jpg)
 
-[![Deck builder showing The Wise Mothman, separate Commander and IFGMCS checks, and cards grouped by type](docs/screenshots/deck-builder.jpg)](docs/screenshots/deck-builder.jpg)
+### Try a hand in one minute
 
-| Deck stats | Solo playtest |
+1. Choose **Explore examples** and open [The Wise Mothman](https://deckwright.cards/?example=mothman). This read-only deck stays separate from your lists.
+2. Expand **Deck stats & opening hands**. Lands supply the resources you need to play cards. With 37 lands in the draw pile, you have a **74.8%** chance of drawing two to four in your first seven cards.
+3. Choose **Draw seven** and check the land count beside the buttons. The hand below has three. Choose **Redraw seven** to try again.
+
+| A read-only example | A seven-card opening hand |
 | --- | --- |
-| [![Opening hand chart showing a 74.8% chance of drawing two to four lands](docs/screenshots/deck-stats.jpg)](docs/screenshots/deck-stats.jpg) | [![Seven cards in hand with The Wise Mothman in the command zone and options to keep or mulligan](docs/screenshots/playtest.jpg)](docs/screenshots/playtest.jpg) |
-| Check the odds of drawing enough lands. | Decide whether to keep a seven-card hand. |
+| [![The Wise Mothman with separate Commander checks and a playgroup point limit](docs/screenshots/read-only.jpg)](docs/screenshots/read-only.jpg) | [![A draw with three lands and 92 cards left in the library](docs/screenshots/seven.jpg)](docs/screenshots/seven.jpg) |
+
+The **31/10** on this example comes from IFGMCS, one playgroup’s scoring rules. New Commander decks start without a points limit.
+
+### Build your own deck
+
+| [Start a blank deck](https://deckwright.cards/?guest=1&work=builder) | [Import a deck](https://deckwright.cards/?guest=1&work=builder&start=import) |
+| --- | --- |
+| [![An untitled Commander deck with zero cards and an Add cards button](docs/screenshots/blank-deck.jpg)](docs/screenshots/blank-deck.jpg) | [![Import options for photos, a link, a pasted list or a file](docs/screenshots/import-deck.jpg)](docs/screenshots/import-deck.jpg) |
+| Choose **Add cards** to start from scratch. | Choose **Paste a list**, enter one card per line, then select **Review cards** and **Save deck**. |
+
+Saving a deck creates a plan. Record the cards you own separately in **Collection**. Guest decks stay in this browser, so export a backup before clearing site data.
 
 ## Architecture
 
