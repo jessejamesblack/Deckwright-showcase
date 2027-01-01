@@ -31,6 +31,14 @@ I built Deckwright to let players experiment freely while keeping an accurate co
 
 The **31/10** on this example comes from IGFMCS, one playgroup’s scoring rules. New Commander decks start without a points limit.
 
+### Find decks by color
+
+Select the blue mana symbol in **My decks** or **Discover** to find decks that include blue. In these sample galleries, both The Wise Mothman and Talrand match. Turn on **Exact match** to see only Talrand, the deck that uses blue alone.
+
+| My decks · Saved lists | Discover · Shared lists |
+| --- | --- |
+| [![My decks with Blue selected, showing The Wise Mothman in Sultai colors and Talrand in Mono-Blue](docs/screenshots/my-decks-filters.jpg)](docs/screenshots/my-decks-filters.jpg) | [![Discover with the blue mana symbol checked and two of three sample decks matching](docs/screenshots/discover-filters.jpg)](docs/screenshots/discover-filters.jpg) |
+
 ### Browse shared decks
 
 Open a deck in [Discover](https://deckwright.cards/?work=discover) to browse it without changing your own lists. As you scroll past the artwork, the top bar stays in place. Select **Discover** to return to the gallery or **My decks** to switch back to your lists.
