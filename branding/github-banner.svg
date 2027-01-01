@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 188" width="1000" height="188" role="img" aria-labelledby="title">
+  <title id="title">Deckwright</title>
+  <defs>
+    <radialGradient id="felt" r="72%">
+      <stop stop-color="#23423f"/>
+      <stop offset="1" stop-color="#101819"/>
+    </radialGradient>
+    <g id="fan" fill="none" stroke="#ecc583">
+      <rect x="-45" y="-86" width="90" height="130" rx="6" transform="rotate(-30)"/>
+      <rect x="-45" y="-86" width="90" height="130" rx="6" transform="rotate(-15)"/>
+      <rect x="-45" y="-86" width="90" height="130" rx="6"/>
+      <path d="M0-58 22-21 0 16-22-21Z M0-36 9-21 0-6-9-21Z"/>
+    </g>
+  </defs>
+  <rect width="1000" height="188" rx="12" fill="url(#felt)"/>
+  <g opacity=".45">
+    <use href="#fan" transform="translate(123 120) rotate(15)"/>
+    <use href="#fan" transform="translate(877 120) scale(-1 1) rotate(15)"/>
+  </g>
+  <g transform="translate(239 39)">
+    <path stroke="#ecc583" stroke-width="4" fill="none" d="M52 12 L88 32 88 76 52 99 16 76 16 32 Z M28 40 L52 54 76 40 76 70 52 85 28 70 Z M52 54 L52 85 M16 32 L52 54 88 32"/>
+    <path fill="#ecc583" d="M52 24L62 31 52 39 42 31Z"/>
+    <text x="110" y="82" font-family="Georgia,serif" font-weight="bold" font-size="76" fill="#f6e9cd">Deckwright</text>
+  </g>
+</svg>
