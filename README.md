@@ -31,6 +31,16 @@ I built Deckwright to let players experiment freely while keeping an accurate co
 
 The **31/10** on this example comes from IGFMCS, one playgroup’s scoring rules. New Commander decks start without a points limit.
 
+### Find a specific printing
+
+Open **Add cards** in the [guest builder](https://deckwright.cards/?guest=1&work=builder) and search for `Sol Ring CMM`. The thumbnails show the two versions in Commander Masters. Choose #410 or #703 by artwork, then select a finish. Adding a card to a plan leaves your inventory unchanged.
+
+[![Sol Ring search results with different artwork for Commander Masters collector numbers 410 and 703](docs/screenshots/printing-search.jpg)](docs/screenshots/printing-search.jpg)
+
+Try `set:cmm` for a set, `#442` for a collector number across sets, or `set:cmm cn:410` for one printing. The shorthand `SLD/442` finds Dance of Many. Quick build also shows thumbnails.
+
+For a ready-made deck, open **Build → Compare with precon → Plan upgrades**. Start at $0 to use loose cards or set a budget for all purchases combined. You can download a shopping list or save a private copy and keep your original deck.
+
 ### Find decks by color
 
 Select the blue mana symbol in **My decks** or **Discover** to find decks that include blue. In these sample galleries, both The Wise Mothman and Talrand match. Turn on **Exact match** to see only Talrand, the deck that uses blue alone.
