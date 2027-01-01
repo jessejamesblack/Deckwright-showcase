@@ -48,6 +48,10 @@ In [guest Discover](https://deckwright.cards/?guest=1&work=discover), open a dec
 | [![An untitled Commander deck with zero cards and an Add cards button](docs/screenshots/blank-deck.jpg)](docs/screenshots/blank-deck.jpg) | [![Import a deck from photos, a link, a pasted list, a file or the preconstructed deck library](docs/screenshots/import-deck.jpg)](docs/screenshots/import-deck.jpg) |
 | Choose **Add cards** to start from scratch. | Choose **Import precon**, search for **Mutant Menace** and select **Save private copy** to try a ready-made deck. |
 
+In **Import precon**, you can filter ready-made decks by color. Select the blue, black and green mana symbols and turn on **Exact match** to find decks with just those three colors. That combination is called **Sultai**. Search for **Mutant Menace** to see an example.
+
+[![Mutant Menace appears as a Sultai deck with blue, black and green selected and Exact match checked](docs/screenshots/precon-colors.jpg)](docs/screenshots/precon-colors.jpg)
+
 Saving a deck creates a plan. Record the cards you own separately in **Collection**. Guest decks stay in this browser, so export a backup before clearing site data.
 
 In the builder, the symbols beside **Sultai** show this deck’s three colors. The deck passes the Commander checks but exceeds the playgroup’s 10-point limit.
