@@ -78,15 +78,18 @@ flowchart TD
 
 Suppose a player owns one copy of a card called Sol Ring. Either deck can use any edition. When they pull it from a binder, the set and collector number matter. **Build** prefers an exact match and can suggest another edition if the player allows it. Confirming the reservation moves an existing copy.
 
-| Action | Available in binder | Held by deck A | Held by deck B | Total owned |
-| --- | ---: | ---: | ---: | ---: |
-| Add Sol Ring to both plans | 1 | 0 | 0 | 1 |
-| Reserve it for A | 0 | 1 | 0 | 1 |
-| Check availability for B | 0 | 1 | 0 | 1 |
-| Release it from A | 1 | 0 | 0 | 1 |
-| Reserve it for B | 0 | 0 | 1 | 1 |
+| Action | Available | Deck A | Deck B | On loan | Total owned |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Add Sol Ring to both plans | 1 | 0 | 0 | 0 | 1 |
+| Reserve it for A | 0 | 1 | 0 | 0 | 1 |
+| Release it from A | 1 | 0 | 0 | 0 | 1 |
+| Lend it to a friend | 0 | 0 | 0 | 1 | 1 |
+| Record its return | 1 | 0 | 0 | 0 | 1 |
+| Reserve it for B | 0 | 0 | 1 | 0 | 1 |
 
-Both lists remain available for playtesting throughout. For every transfer, **available copies + all reservations = total owned**.
+Both lists remain available for playtesting throughout. **Available copies + reservations + copies on loan = total owned.** A proxy is a stand-in and counts separately.
+
+Recording a loan keeps the card in the owner's collection while preventing a second reservation. The tradeoff is that the owner has to record the return. In a guest or private collection, **Loans and returns** lets the owner check in one copy at a time. Public deck links omit borrower details.
 
 ### 2. Retry additions selectively
 
