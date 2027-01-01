@@ -17,17 +17,17 @@ I built Deckwright to let players experiment freely while keeping an accurate co
 
 [Open Deckwright](https://deckwright.cards/) without an account. Choose **Start a blank deck**, **Import a deck** or **Explore examples**. If you already have a guest deck in this browser, **Resume building** takes you back to it.
 
-[![Deckwright homepage with three ways to start and a fan of cards](docs/screenshots/start.jpg)](docs/screenshots/start.jpg)
+[![Deckwright homepage with Discover, Collection and Builder in the top bar above the three starting options](docs/screenshots/start.jpg)](docs/screenshots/start.jpg)
 
 ### Try a hand in one minute
 
-1. Choose **Explore examples** and open [The Wise Mothman](https://deckwright.cards/?example=mothman). This read-only deck stays separate from your lists.
+1. Choose **Explore examples** and open [The Wise Mothman](https://deckwright.cards/?example=mothman). This read-only deck stays separate from your lists. On a phone, tap **More** in the bottom menu to find **Discover**.
 2. Expand **Deck stats & opening hands**. Lands supply the resources you need to play cards. With 37 lands in the draw pile, you have a **74.8%** chance of drawing two to four in your first seven cards.
 3. Choose **Draw seven** and check the land count beside the buttons. The hand below has three. Choose **Redraw seven** to try again.
 
 | A read-only example | A seven-card opening hand |
 | --- | --- |
-| [![The Wise Mothman with black, green and blue mana symbols beside Sultai, plus separate Commander and playgroup checks](docs/screenshots/read-only.jpg)](docs/screenshots/read-only.jpg) | [![A draw with three lands and 92 cards left in the library](docs/screenshots/seven.jpg)](docs/screenshots/seven.jpg) |
+| [![The Wise Mothman in read-only mode with deck actions above the card art and mobile navigation below the deck checks](docs/screenshots/read-only.jpg)](docs/screenshots/read-only.jpg) | [![Seven cards, including three lands, between the compact deck actions and the bottom navigation](docs/screenshots/seven.jpg)](docs/screenshots/seven.jpg) |
 
 The **31/10** on this example comes from IGFMCS, one playgroup’s scoring rules. New Commander decks start without a points limit.
 
