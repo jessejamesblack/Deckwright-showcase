@@ -87,6 +87,14 @@ In the builder, the symbols beside **Sultai** show this deck’s three colors. T
 | [![The Wise Mothman’s Sultai mana symbols above a chart showing a 74.8% chance of drawing two to four lands](docs/screenshots/deck-stats.jpg)](docs/screenshots/deck-stats.jpg) | [![The same Sultai deck in solo playtest with seven cards, one land and the option to draw a new hand](docs/screenshots/playtest.jpg)](docs/screenshots/playtest.jpg) |
 | Check how often the deck draws enough lands to get started. | This hand has just one land. Would you keep it or draw again? |
 
+### Compare a deck with its original
+
+Open **Build → Compare with precon**. If the original is already selected, choose **Change original** to search by its colors. In this example, replacing The Wise Mothman with Atraxa adds white to the deck’s color identity. The original **Mutant Menace** still uses only black, green and blue.
+
+| Find the original by its mana symbols | Compare both color identities |
+| --- | --- |
+| [![The original deck picker with blue, black and green selected and Exact match checked, showing Mutant Menace among the Sultai results](docs/screenshots/precon-compare-filters.jpg)](docs/screenshots/precon-compare-filters.jpg) | [![The four-color Atraxa deck above the original Sultai Mutant Menace deck, with Atraxa added and The Wise Mothman removed](docs/screenshots/precon-compare-colors.jpg)](docs/screenshots/precon-compare-colors.jpg) |
+
 ## Architecture
 
 The React editor runs inventory checks and calculates opening-hand odds in the browser. Guests store drafts locally. Signed-in players can save to a private or shared workspace. Amazon Cognito issues the sign-in token, API Gateway validates it, and a Lambda function checks access to the selected workspace.
