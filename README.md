@@ -15,9 +15,9 @@ I built Deckwright to let players experiment freely while keeping an accurate co
 
 ## Inside Deckwright
 
-[Open Deckwright](https://deckwright.cards/) without an account. Choose **Start a blank deck**, **Import a deck** or **Explore examples**. If you already have a guest deck in this browser, **Resume building** takes you back to it.
+[Open Deckwright](https://deckwright.cards/) and choose **Try a sample upgrade**. Select **Sol Ring** to see why a card reserved in another deck still costs money to add. Change the budget and point limit to see which checks pass. The example leaves your collection untouched.
 
-[![Deckwright homepage with Discover, Collection and Builder in the top bar above the three starting options](docs/screenshots/start.jpg)](docs/screenshots/start.jpg)
+[![Deckwright home with Try a sample upgrade, Start a blank deck and Import a deck](docs/screenshots/start.jpg)](docs/screenshots/start.jpg)
 
 ### Try a hand in one minute
 
@@ -47,13 +47,15 @@ Select the blue mana symbol in **My decks** or **Discover** to find decks that i
 | --- | --- |
 | [![My decks with Blue selected, showing The Wise Mothman in Sultai colors and Talrand in Mono-Blue](docs/screenshots/my-decks-filters.jpg)](docs/screenshots/my-decks-filters.jpg) | [![Discover with the blue mana symbol checked and two of three sample decks matching](docs/screenshots/discover-filters.jpg)](docs/screenshots/discover-filters.jpg) |
 
-In **Collection**, select the same blue mana symbol to answer two questions. **Which saved decks can I build?** shows how many cards you still need for each list. **Discover Commander decks** suggests new lists using the loose cards you have available.
+In **Collection**, open **Collection tools** and select the same blue mana symbol to answer two questions. **Which saved decks can I build?** shows how many cards you still need for each list. **Discover Commander decks** suggests new lists using the loose cards you have available.
 
 | Check saved decks | Explore new decks |
 | --- | --- |
 | [![Collection with Blue selected shows 64 cards still needed for Talrand and 93 for The Wise Mothman](docs/screenshots/collection-saved-filters.jpg)](docs/screenshots/collection-saved-filters.jpg) | [![Collection’s blue mana filter finds two commanders, The Wise Mothman and Talrand, and shows available cards for each suggested deck](docs/screenshots/collection-commander-filters.jpg)](docs/screenshots/collection-commander-filters.jpg) |
 
 ### Browse shared decks
+
+New decks start private unless you have saved a different preference. A play guide stays private when you share an ordinary deck link. To include a guide, open **Share → Tournament snapshots**, choose **Preview guide snapshot** and review the text before selecting **Publish snapshot with guide**.
 
 Open a deck in [Discover](https://deckwright.cards/?work=discover) to browse it without changing your own lists. As you scroll past the artwork, the top bar stays in place. Select **Discover** to return to the gallery or **My decks** to switch back to your lists. Choose **Compare with collection** in Discover to check what you could build without sharing your inventory.
 
@@ -82,10 +84,12 @@ In the builder, the symbols beside **Sultai** show this deck’s three colors. T
 
 | Deck Stats | Playtest |
 | --- | --- |
-| [![The Wise Mothman’s Sultai mana symbols above a chart showing a 74.8% chance of drawing two to four lands](docs/screenshots/deck-stats.jpg)](docs/screenshots/deck-stats.jpg) | [![The same Sultai deck in solo playtest with seven cards, two lands and the option to draw a new hand](docs/screenshots/playtest.jpg)](docs/screenshots/playtest.jpg) |
-| Check how often the deck draws enough lands to get started. | This hand has two lands. Would you keep it or draw again? |
+| [![The Wise Mothman’s Sultai mana symbols above a chart showing a 74.8% chance of drawing two to four lands](docs/screenshots/deck-stats.jpg)](docs/screenshots/deck-stats.jpg) | [![The same Sultai deck in solo playtest with seven cards, no lands and a suggestion to take a mulligan](docs/screenshots/playtest.jpg)](docs/screenshots/playtest.jpg) |
+| Check how often the deck draws enough lands to get started. | This hand has no lands. Choose **Mulligan** to try another hand. |
 
 ### Find a deck within budget
+
+In **Collection**, open a card to see its copies. Choose **Actions → Use in deck** and select the destination. For a plan that uses only available cards, choose the $0 preset in **Optimize**.
 
 Open the [Precon gallery](https://deckwright.cards/?guest=1&work=precons) to browse ready-made decks. On a phone, choose **More → Precons**. Search for `PIP` to see the four Fallout decks, then select **Mutant Menace** to see which cards you would need to buy. For missing cards, **Any printing** uses the lowest eligible price at your selected source across nonfoil, foil and etched finishes. Choose **Exact printing and finish** to price the original versions. Saving a private copy leaves your inventory unchanged.
 
