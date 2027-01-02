@@ -120,7 +120,9 @@ Discover and public profiles can show card art even when a deck has no commander
 [![Sample Discover listings with cover art for Standard, Casual and Commander decks](docs/screenshots/discover-covers.jpg)](docs/screenshots/discover-covers.jpg)
 
 
-To show a deck summary in chat, open **Link with chat preview** under a shared live deck or published snapshot and copy the preview address. Anyone with that link can open the deck. Deckwright checks access each time someone opens it, but a chat app may keep the title, summary and art after you revoke access.
+Use **Copy live link** for a deck that follows your edits, or **Copy link** beside a published snapshot for a fixed version. Both open directly in the deck viewer. Try [Krenko, Mob Boss](https://deckwright.cards/?example=krenko).
+
+The same link gives chat apps a title, summary and card image. Deckwright checks public access on each request. A chat app may keep an earlier preview after you edit a deck or revoke its link.
 
 New decks start private unless you have saved a different preference. A play guide stays private when you share an ordinary deck link. To include a guide, open **Share → Tournament snapshots**, choose **Preview guide snapshot** and review the text before selecting **Publish snapshot with guide**.
 
