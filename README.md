@@ -15,6 +15,14 @@ I built Deckwright to let players experiment freely while keeping an accurate co
 
 ## Inside Deckwright
 
+### Track a game offline
+
+Open [Life tracker](https://deckwright.cards/tracker/index.html) while connected. Once **Ready offline** appears, bookmark the tracker page. Choose **Start at 40**, change a score, then reload and try **Undo**. The seats face the players around the table.
+
+[![Four seats around a table with one player at 39 life and three at 40, plus Undo and turn controls](docs/screenshots/life-tracker.jpg)](docs/screenshots/life-tracker.jpg)
+
+To share scores across devices, open **Tools → Share table**, exchange the invitation and reply codes, and approve the seat on the host. Scores travel directly between devices. For a League match, queue the result on your device and review it online before submitting it for confirmation.
+
 [Open Deckwright](https://deckwright.cards/) and choose **Try a sample upgrade**. Select **Sol Ring** to see why a card reserved in another deck still costs money to add. Change the budget and point limit to see which checks pass. The example leaves your collection untouched.
 
 [![Deckwright home with Try a sample upgrade, Start a blank deck and Import a deck](docs/screenshots/start.jpg)](docs/screenshots/start.jpg)
@@ -101,7 +109,11 @@ In **Collection**, open a card to see its copies. Choose **Actions → Use in de
 
 Open the [Precon gallery](https://deckwright.cards/?guest=1&work=precons) to browse ready-made decks. On a phone, choose **More → Precons**. Search for `PIP` to see the four Fallout decks, then select **Mutant Menace** to see which cards you would need to buy. For missing cards, **Any printing** uses the lowest eligible price at your selected source across nonfoil, foil and etched finishes. Choose **Exact printing and finish** to price the original versions. Saving a private copy leaves your inventory unchanged.
 
-[![Precons selected in the workspace, with four Fallout decks and an $81.69 estimate for all 100 Mutant Menace cards using Any printing](docs/screenshots/precon-gallery.jpg)](docs/screenshots/precon-gallery.jpg)
+[![Four Fallout decks in the Precon gallery with separate estimates for missing cards](docs/screenshots/precon-gallery.jpg)](docs/screenshots/precon-gallery.jpg)
+
+Open **Mutant Menace** to inspect the cards as published. The viewer keeps the original art, printing and finish even if you own another version. Group by mana value, open **Stats**, then choose **Back to results** to keep your search. **Save private copy** creates an editable deck.
+
+[![Read-only Mutant Menace edition with The Wise Mothman, a private copy action and cards grouped by type](docs/screenshots/precon-edition.jpg)](docs/screenshots/precon-edition.jpg)
 
 ### Compare a deck with its original
 
