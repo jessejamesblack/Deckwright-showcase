@@ -53,13 +53,27 @@ Open **Add cards** in the [guest builder](https://deckwright.cards/?guest=1&work
 
 Try `set:cmm` for a set, `#442` for a collector number across sets, or `set:cmm cn:410` for one printing. The shorthand `SLD/442` finds Dance of Many. Quick build also shows thumbnails.
 
+### Organize your decks
+
+In **My decks**, select the star to pin a deck within the current search. Choose **Commander name** to sort favorites and other matches alphabetically within each group. Folder names and stars stay private when you share a deck.
+
+Use the deck’s **⋯** menu to choose a parent folder and enter a folder name. Filter by that folder and open **Manage folder** to rename it or move it with its subfolders. A parent folder includes decks in its subfolders.
+
+[![Manage folder showing Active nested under Friday games, with two decks and a favorite star](docs/screenshots/my-decks-folders.jpg)](docs/screenshots/my-decks-folders.jpg)
+
+### Find a League registration
+
+Open **League → Registered decks** and search by player, deck or commander. In this sample, searching for Mothman finds one of a player’s 17 decks. Expand a player to see individual registrations without leaving the list.
+
+[![A Mothman search finds registration 41 with its record and points in a sample league](docs/screenshots/league-search.jpg)](docs/screenshots/league-search.jpg)
+
 ### Find decks by color
 
 Select the blue mana symbol in **My decks** or **Discover** to find decks that include blue. In these sample galleries, both The Wise Mothman and Talrand match. Turn on **Exact match** to see only Talrand, the deck that uses blue alone.
 
 | My decks · Saved lists | Discover · Shared lists |
 | --- | --- |
-| [![My decks with Blue selected, showing The Wise Mothman in Sultai colors and Talrand in Mono-Blue](docs/screenshots/my-decks-filters.jpg)](docs/screenshots/my-decks-filters.jpg) | [![Discover filtered to blue, showing two decks, one with a sample creator byline and champion tag](docs/screenshots/discover-filters.jpg)](docs/screenshots/discover-filters.jpg) |
+| [![My decks filtered to blue and sorted by Commander name, with The Wise Mothman pinned above Talrand](docs/screenshots/my-decks-filters.jpg)](docs/screenshots/my-decks-filters.jpg) | [![Discover filtered to blue, showing two decks, one with a sample creator byline and champion tag](docs/screenshots/discover-filters.jpg)](docs/screenshots/discover-filters.jpg) |
 
 In **Collection**, open **Collection tools** and select the same blue mana symbol to answer two questions. **Which saved decks can I build?** shows how many cards you still need for each list. **Discover Commander decks** suggests new lists using the loose cards you have available.
 
