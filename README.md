@@ -103,6 +103,14 @@ Open **Build → Compare with precon → Plan upgrades**. Enter $0 to use only l
 
 In this example, the binder supplies one of the three cards. **Download purchases** lists just the other two. **Save private upgrade** creates a separate deck and leaves the original and your inventory unchanged.
 
+#### Upgrade with cards you already own
+
+Set **Upgrade budget** to **$0** to use only available cards from **Collection**. Here, the sample binders hold all three replacements from the example above, so the same swaps cost **$0.00** and there’s no shopping list to download.
+
+| Find a card in your binder | Review all three swaps |
+| --- | --- |
+| [![Mutant Menace with a zero-dollar budget and a foil Pongify available in the Blue binder to replace Putrefy](docs/screenshots/upgrade-zero-swaps.jpg)](docs/screenshots/upgrade-zero-swaps.jpg) | [![Oblivion’s Hunger and Inspired Idea come from the Black and Blue binders. The planner shows three swaps selected and $0.00 to buy.](docs/screenshots/upgrade-zero-review.jpg)](docs/screenshots/upgrade-zero-review.jpg) |
+
 ## Architecture
 
 The React editor runs inventory checks and calculates opening-hand odds in the browser. Guests store drafts locally. Signed-in players can save to a private or shared workspace. Amazon Cognito issues the sign-in token, API Gateway validates it, and a Lambda function checks access to the selected workspace.
