@@ -97,6 +97,12 @@ Open **Build → Compare with precon**. If the original is already selected, cho
 
 Open **Build → Compare with precon → Plan upgrades**. Enter $0 to use only loose cards, or set one budget for all new purchases. The planner starts from the published deck list.
 
+Expand **No playgroup rules · Price source** below the budget. Choose a ruleset to check the suggested swaps against your group’s limits, and choose a price source for purchase estimates. Then select **Find upgrades**.
+
+| Default settings | Playgroup settings |
+| --- | --- |
+| [![Mutant Menace planner with Playgroup rules and Price source expanded, showing No playgroup rules and Scryfall](docs/screenshots/planner-defaults.jpg)](docs/screenshots/planner-defaults.jpg) | [![The same $5 plan with IGFMCS selected for playgroup rules and TCGplayer selected for prices](docs/screenshots/planner-playgroup.jpg)](docs/screenshots/planner-playgroup.jpg) |
+
 | Choose swaps | Review the cost and opening hands |
 | --- | --- |
 | [![Mutant Menace upgrade planner with a $5 budget suggests replacing Putrefy with Pongify from the Blue binder](docs/screenshots/upgrade-swaps.jpg)](docs/screenshots/upgrade-swaps.jpg) | [![Three selected swaps cost $0.24 in new purchases and leave $4.76. The planner compares opening hands before and after the swaps.](docs/screenshots/upgrade-review.jpg)](docs/screenshots/upgrade-review.jpg) |
