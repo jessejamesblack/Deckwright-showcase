@@ -31,6 +31,12 @@ I built Deckwright to let players experiment freely while keeping an accurate co
 
 The **31/10** on this example comes from IGFMCS, one playgroup’s scoring rules. New Commander decks start without a points limit.
 
+### Import a deck list
+
+Choose **Import deck → Paste a list** or upload a text file. Try `1 Dusk/Dawn (MKC) 61` under a `Sideboard` heading. Review shows both halves as one card and keeps the printing and zone. If a name matches several cards, choose the one you meant before saving.
+
+For a deck with two commanders, leave a blank line after the other 98 cards and put each commander on its own line. Check the suggested pair in **Review cards**. You can change the selection before saving.
+
 ### Find a specific printing
 
 Open **Add cards** in the [guest builder](https://deckwright.cards/?guest=1&work=builder) and search for `Sol Ring CMM`. The thumbnails show the two versions in Commander Masters. Choose #410 or #703 by artwork, then select a finish. Adding a card to a plan leaves your inventory unchanged.
@@ -45,7 +51,7 @@ Select the blue mana symbol in **My decks** or **Discover** to find decks that i
 
 | My decks · Saved lists | Discover · Shared lists |
 | --- | --- |
-| [![My decks with Blue selected, showing The Wise Mothman in Sultai colors and Talrand in Mono-Blue](docs/screenshots/my-decks-filters.jpg)](docs/screenshots/my-decks-filters.jpg) | [![Discover with the blue mana symbol checked and two of three sample decks matching](docs/screenshots/discover-filters.jpg)](docs/screenshots/discover-filters.jpg) |
+| [![My decks with Blue selected, showing The Wise Mothman in Sultai colors and Talrand in Mono-Blue](docs/screenshots/my-decks-filters.jpg)](docs/screenshots/my-decks-filters.jpg) | [![Discover filtered to blue, showing two decks, one with a sample creator byline and champion tag](docs/screenshots/discover-filters.jpg)](docs/screenshots/discover-filters.jpg) |
 
 In **Collection**, open **Collection tools** and select the same blue mana symbol to answer two questions. **Which saved decks can I build?** shows how many cards you still need for each list. **Discover Commander decks** suggests new lists using the loose cards you have available.
 
@@ -54,6 +60,8 @@ In **Collection**, open **Collection tools** and select the same blue mana symbo
 | [![Collection with Blue selected shows 64 cards still needed for Talrand and 93 for The Wise Mothman](docs/screenshots/collection-saved-filters.jpg)](docs/screenshots/collection-saved-filters.jpg) | [![Collection’s blue mana filter finds two commanders, The Wise Mothman and Talrand, and shows available cards for each suggested deck](docs/screenshots/collection-commander-filters.jpg)](docs/screenshots/collection-commander-filters.jpg) |
 
 ### Browse shared decks
+
+Select a creator’s **@handle** to see their public decks. Creators can leave their decks anonymous. The sample above shows how a champion tag looks when a league owner allows it and the confirmed champion chooses to display it. The tag disappears when the title changes hands.
 
 New decks start private unless you have saved a different preference. A play guide stays private when you share an ordinary deck link. To include a guide, open **Share → Tournament snapshots**, choose **Preview guide snapshot** and review the text before selecting **Publish snapshot with guide**.
 
