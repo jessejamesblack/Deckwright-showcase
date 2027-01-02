@@ -19,6 +19,10 @@ I built Deckwright to let players experiment freely while keeping an accurate co
 
 Open [Life tracker](https://deckwright.cards/tracker/index.html) while connected. Once **Ready offline** appears, bookmark the tracker page. Choose **Start at 40**, change a score, then reload and try **Undo**. The seats face the players around the table.
 
+On a phone, open **More → Life tracker**. You can switch tools from setup, game history, backup and card libraries. During play, the scores fill the screen. Choose **Tools → Workspace navigation** to see the menu, then **Resume game** to return to the same scores.
+
+[![Life tracker setup with the workspace navigation, Ready offline status and starting life options](docs/screenshots/tracker-setup.jpg)](docs/screenshots/tracker-setup.jpg)
+
 [![Four seats around a table with one player at 39 life and three at 40, plus Undo and turn controls](docs/screenshots/life-tracker.jpg)](docs/screenshots/life-tracker.jpg)
 
 To share scores across devices, open **Tools → Share table**, exchange the invitation and reply codes, and approve the seat on the host. Scores travel directly between devices. For a League match, queue the result on your device and review it online before submitting it for confirmation.
