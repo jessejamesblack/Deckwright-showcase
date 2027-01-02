@@ -39,8 +39,6 @@ Open **Add cards** in the [guest builder](https://deckwright.cards/?guest=1&work
 
 Try `set:cmm` for a set, `#442` for a collector number across sets, or `set:cmm cn:410` for one printing. The shorthand `SLD/442` finds Dance of Many. Quick build also shows thumbnails.
 
-For a ready-made deck, open **Build → Compare with precon → Plan upgrades**. Start at $0 to use loose cards or set a budget for all purchases combined. You can download a shopping list or save a private copy and keep your original deck.
-
 ### Find decks by color
 
 Select the blue mana symbol in **My decks** or **Discover** to find decks that include blue. In these sample galleries, both The Wise Mothman and Talrand match. Turn on **Exact match** to see only Talrand, the deck that uses blue alone.
@@ -94,6 +92,16 @@ Open **Build → Compare with precon**. If the original is already selected, cho
 | Find the original by its mana symbols | Compare both color identities |
 | --- | --- |
 | [![The original deck picker with blue, black and green selected and Exact match checked, showing Mutant Menace among the Sultai results](docs/screenshots/precon-compare-filters.jpg)](docs/screenshots/precon-compare-filters.jpg) | [![The four-color Atraxa deck above the original Sultai Mutant Menace deck, with Atraxa added and The Wise Mothman removed](docs/screenshots/precon-compare-colors.jpg)](docs/screenshots/precon-compare-colors.jpg) |
+
+### Plan precon upgrades
+
+Open **Build → Compare with precon → Plan upgrades**. Enter $0 to use only loose cards, or set one budget for all new purchases. The planner starts from the published deck list.
+
+| Choose swaps | Review the cost and opening hands |
+| --- | --- |
+| [![Mutant Menace upgrade planner with a $5 budget suggests replacing Putrefy with Pongify from the Blue binder](docs/screenshots/upgrade-swaps.jpg)](docs/screenshots/upgrade-swaps.jpg) | [![Three selected swaps cost $0.24 in new purchases and leave $4.76. The planner compares opening hands before and after the swaps.](docs/screenshots/upgrade-review.jpg)](docs/screenshots/upgrade-review.jpg) |
+
+In this example, the binder supplies one of the three cards. **Download purchases** lists just the other two. **Save private upgrade** creates a separate deck and leaves the original and your inventory unchanged.
 
 ## Architecture
 
