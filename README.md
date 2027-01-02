@@ -55,6 +55,16 @@ Try `set:cmm` for a set, `#442` for a collector number across sets, or `set:cmm 
 
 Press **Shift+Enter** in Add cards or Quick build to add the first result. On a phone, tap **Quick add first result**. Use **Undo** to reverse it. Drop a Scryfall card link onto the builder to review that printing before adding it.
 
+### Check combos and mana
+
+In **Decklist**, choose **Combo** to see which cards work together and which combinations need one more piece. A card can belong to several combinations. Showing it once keeps the deck count accurate. Check the markers on each card for rules that apply to it.
+
+Open **Stats → Colored mana** to compare what spells cost with what the deck can produce. The Wise Mothman sample has 29 required blue symbols and 19 potential blue sources. A source can count for several colors, and some need other cards to work. The counts alone cannot tell you whether you can cast a spell on a given turn.
+
+| Group by Combo | Compare mana by color |
+| --- | --- |
+| [![The Wise Mothman deck with four cards in Complete and five in One away](docs/screenshots/combo-groups.jpg)](docs/screenshots/combo-groups.jpg) | [![Colored mana table with required symbols, flexible payments and potential sources for each color](docs/screenshots/colored-mana.jpg)](docs/screenshots/colored-mana.jpg) |
+
 ### Review and export a deck
 
 Group cards by **Mana value** to see lands separately from spells that cost zero. In **Optimize**, each suggested addition has its own set of possible cuts. An optional AI review can recommend keeping the existing card. Review the swap before applying it.
@@ -120,7 +130,7 @@ Saving a deck creates a plan. Record the cards you own separately in **Collectio
 
 In the builder, the symbols beside **Sultai** show this deck’s three colors. The deck passes the Commander checks but exceeds the playgroup’s 10-point limit.
 
-[![The Wise Mothman deck builder showing black, green and blue mana symbols beside Sultai, separate Commander and IGFMCS checks, and cards grouped by type](docs/screenshots/deck-builder.jpg)](docs/screenshots/deck-builder.jpg)
+[![The Wise Mothman deck builder showing black, green and blue mana symbols beside Sultai, separate Commander and IGFMCS checks, and rule markers on cards grouped by type](docs/screenshots/deck-builder.jpg)](docs/screenshots/deck-builder.jpg)
 
 | Deck Stats | Playtest |
 | --- | --- |
