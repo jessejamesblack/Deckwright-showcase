@@ -125,6 +125,16 @@ Expand **Compare card text** beneath a suggestion to read both cards. These two 
 | --- | --- |
 | [![Expanded comparison of Putrefy and Pongify. Putrefy can destroy an artifact or a creature. Pongify targets only creatures and gives the controller a 3/3 Ape.](docs/screenshots/upgrade-text-removal.jpg)](docs/screenshots/upgrade-text-removal.jpg) | [![Expanded comparison of Inspiring Call and Oblivion’s Hunger. Inspiring Call protects all your creatures with +1/+1 counters. Oblivion’s Hunger protects one creature, even without a counter.](docs/screenshots/upgrade-text-protection.jpg)](docs/screenshots/upgrade-text-protection.jpg) |
 
+#### Check IGFMCS points before and after upgrades
+
+Select **IGFMCS** under **Playgroup rules**, then choose **Find upgrades**. Each swap shows its effect on the original deck. The **IGFMCS points** row under **Original → upgrade** shows the combined effect of all selected swaps.
+
+| Mana Drain only · 5 → 7 points | Mana Drain and Rhystic Study · 5 → 9 points |
+| --- | --- |
+| [![Deep Clue Sea starts at 5 IGFMCS points. Selecting Mana Drain raises the total to 7 out of 10.](docs/screenshots/igfmcs-one-swap.jpg)](docs/screenshots/igfmcs-one-swap.jpg) | [![Both swaps selected. Deep Clue Sea goes from 5 to 9 IGFMCS points, one below the 10-point limit.](docs/screenshots/igfmcs-two-swaps.jpg)](docs/screenshots/igfmcs-two-swaps.jpg) |
+
+Both cards are in the sample collection, so upgrading **Deep Clue Sea** costs $0 either way. Selecting both leaves one point under the playgroup’s 10-point limit.
+
 ## Architecture
 
 The React editor runs inventory checks and calculates opening-hand odds in the browser. Guests store drafts locally. Signed-in players can save to a private or shared workspace. Amazon Cognito issues the sign-in token, API Gateway validates it, and a Lambda function checks access to the selected workspace.
