@@ -113,6 +113,13 @@ In **Collection**, open **Collection tools** and select the same blue mana symbo
 
 Select a creator’s **@handle** to see their public decks. Creators can leave their decks anonymous. The sample above shows how a champion tag looks when a league owner allows it and the confirmed champion chooses to display it. The tag disappears when the title changes hands.
 
+Signed in? Open **Account → Profile** to choose a handle and check what visitors can see. You can also reach these settings from **Share**. Choosing a handle leaves private decks private.
+
+Discover and public profiles can show card art even when a deck has no commander. A Commander deck uses its first commander. Other decks favor artwork you chose for a main-deck card. Older listings pick up the cover on the next save.
+
+[![Sample Discover listings with cover art for Standard, Casual and Commander decks](docs/screenshots/discover-covers.jpg)](docs/screenshots/discover-covers.jpg)
+
+
 To show a deck summary in chat, open **Link with chat preview** under a shared live deck or published snapshot and copy the preview address. Anyone with that link can open the deck. Deckwright checks access each time someone opens it, but a chat app may keep the title, summary and art after you revoke access.
 
 New decks start private unless you have saved a different preference. A play guide stays private when you share an ordinary deck link. To include a guide, open **Share → Tournament snapshots**, choose **Preview guide snapshot** and review the text before selecting **Publish snapshot with guide**.
