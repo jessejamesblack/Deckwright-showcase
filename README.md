@@ -166,6 +166,12 @@ Open **Mutant Menace** to inspect the cards as published. The viewer keeps the o
 
 [![Read-only Mutant Menace edition with The Wise Mothman, a private copy action and cards grouped by type](docs/screenshots/precon-edition.jpg)](docs/screenshots/precon-edition.jpg)
 
+**Imported** means you saved this edition in the current workspace, even if you renamed the deck. It says nothing about which cards you own. **Possible match** means an older plan has the same title but no edition ID.
+
+Choose **Open existing** to continue editing. To start over from the published list, choose **Save private copy** and then **Import duplicate**. The original deck and your collection stay unchanged.
+
+[![Mutant Menace recognizes Friday upgrades as a saved copy and offers Open existing, Cancel and Import duplicate](docs/screenshots/precon-duplicate.jpg)](docs/screenshots/precon-duplicate.jpg)
+
 ### Compare a deck with its original
 
 Open **Build → Compare with precon**. If the original is already selected, choose **Change original** to search by its colors. In this example, replacing The Wise Mothman with Atraxa adds white to the deck’s color identity. The original **Mutant Menace** still uses only black, green and blue.
