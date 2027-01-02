@@ -55,7 +55,7 @@ In **Collection**, select the same blue mana symbol to answer two questions. **W
 
 ### Browse shared decks
 
-Open a deck in [Discover](https://deckwright.cards/?work=discover) to browse it without changing your own lists. As you scroll past the artwork, the top bar stays in place. Select **Discover** to return to the gallery or **My decks** to switch back to your lists.
+Open a deck in [Discover](https://deckwright.cards/?work=discover) to browse it without changing your own lists. As you scroll past the artwork, the top bar stays in place. Select **Discover** to return to the gallery or **My decks** to switch back to your lists. Choose **Compare with collection** in Discover to check what you could build without sharing your inventory.
 
 In [guest Discover](https://deckwright.cards/?guest=1&work=discover), open a deck and select a card. To track a stand-in for a card you don’t own, choose **Record proxy in my collection**. Confirm it in Collection. If you already recorded the copy, choose **Mark one as proxy** instead. It stays in its deck and no longer counts toward ownership or collection value.
 
@@ -82,8 +82,14 @@ In the builder, the symbols beside **Sultai** show this deck’s three colors. T
 
 | Deck Stats | Playtest |
 | --- | --- |
-| [![The Wise Mothman’s Sultai mana symbols above a chart showing a 74.8% chance of drawing two to four lands](docs/screenshots/deck-stats.jpg)](docs/screenshots/deck-stats.jpg) | [![The same Sultai deck in solo playtest with seven cards, one land and the option to draw a new hand](docs/screenshots/playtest.jpg)](docs/screenshots/playtest.jpg) |
-| Check how often the deck draws enough lands to get started. | This hand has just one land. Would you keep it or draw again? |
+| [![The Wise Mothman’s Sultai mana symbols above a chart showing a 74.8% chance of drawing two to four lands](docs/screenshots/deck-stats.jpg)](docs/screenshots/deck-stats.jpg) | [![The same Sultai deck in solo playtest with seven cards, two lands and the option to draw a new hand](docs/screenshots/playtest.jpg)](docs/screenshots/playtest.jpg) |
+| Check how often the deck draws enough lands to get started. | This hand has two lands. Would you keep it or draw again? |
+
+### Find a deck within budget
+
+Open the [Precon gallery](https://deckwright.cards/?guest=1&work=precons) to browse ready-made decks. On a phone, choose **More → Precons**. Search for `PIP` to see the four Fallout decks, then select **Mutant Menace** to see which cards you would need to buy. Each estimate uses the cards available for that deck. Saving a private copy leaves your inventory unchanged.
+
+[![Precons selected in the workspace, with four Fallout decks showing their colors, missing copies and estimated costs](docs/screenshots/precon-gallery.jpg)](docs/screenshots/precon-gallery.jpg)
 
 ### Compare a deck with its original
 
