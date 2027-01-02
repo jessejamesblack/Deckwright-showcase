@@ -55,6 +55,14 @@ Try `set:cmm` for a set, `#442` for a collector number across sets, or `set:cmm 
 
 Press **Shift+Enter** in Add cards or Quick build to add the first result. On a phone, tap **Quick add first result**. Use **Undo** to reverse it. Drop a Scryfall card link onto the builder to review that printing before adding it.
 
+### Find cards that fit a deck
+
+In **Quick build**, select **Deck**, clear the search box and open **Browse synergy suggestions**. Each suggestion lists what it has in common with your deck. The commander gets extra weight. Check the card text before adding it, since two cards that share a mechanic can still work against each other.
+
+Choose **Available owned cards only** to find loose copies in your collection. Adding a suggestion changes the plan and leaves the physical copy available.
+
+[![Quick build beside The Wise Mothman, showing shared mechanics and the available copies filter](docs/screenshots/synergy.jpg)](docs/screenshots/synergy.jpg)
+
 ### Check combos and mana
 
 In **Decklist**, choose **Combo** to see which cards work together and which combinations need one more piece. A card can belong to several combinations. Showing it once keeps the deck count accurate. Check the markers on each card for rules that apply to it.
@@ -104,6 +112,8 @@ In **Collection**, open **Collection tools** and select the same blue mana symbo
 ### Browse shared decks
 
 Select a creator’s **@handle** to see their public decks. Creators can leave their decks anonymous. The sample above shows how a champion tag looks when a league owner allows it and the confirmed champion chooses to display it. The tag disappears when the title changes hands.
+
+To show a deck summary in chat, open **Link with chat preview** under a shared live deck or published snapshot and copy the preview address. Anyone with that link can open the deck. Deckwright checks access each time someone opens it, but a chat app may keep the title, summary and art after you revoke access.
 
 New decks start private unless you have saved a different preference. A play guide stays private when you share an ordinary deck link. To include a guide, open **Share → Tournament snapshots**, choose **Preview guide snapshot** and review the text before selecting **Publish snapshot with guide**.
 
