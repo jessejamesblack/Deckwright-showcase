@@ -49,9 +49,19 @@ For a deck with two commanders, leave a blank line after the other 98 cards and 
 
 Open **Add cards** in the [guest builder](https://deckwright.cards/?guest=1&work=builder) and search for `Sol Ring CMM`. The thumbnails show the two versions in Commander Masters. Choose #410 or #703 by artwork, then select a finish. Adding a card to a plan leaves your inventory unchanged.
 
-[![Sol Ring search results with different artwork for Commander Masters collector numbers 410 and 703](docs/screenshots/printing-search.jpg)](docs/screenshots/printing-search.jpg)
+[![Sol Ring results for Commander Masters #410 and #703 with a quick add button below the first printing](docs/screenshots/printing-search.jpg)](docs/screenshots/printing-search.jpg)
 
 Try `set:cmm` for a set, `#442` for a collector number across sets, or `set:cmm cn:410` for one printing. The shorthand `SLD/442` finds Dance of Many. Quick build also shows thumbnails.
+
+Press **Shift+Enter** in Add cards or Quick build to add the first result. On a phone, tap **Quick add first result**. Use **Undo** to reverse it. Drop a Scryfall card link onto the builder to review that printing before adding it.
+
+### Review and export a deck
+
+Group cards by **Mana value** to see lands separately from spells that cost zero. In **Optimize**, each suggested addition has its own set of possible cuts. An optional AI review can recommend keeping the existing card. Review the swap before applying it.
+
+In **Export**, select **Plain text** and choose the zones to include. **Copy list** and **Download file** combine matching names into one line with a quantity. Choose **Deckwright JSON** when you need to keep printing and zone details.
+
+[![Plain text export of The Wise Mothman with Commander and Main deck selected, plus Copy list and Download file](docs/screenshots/plain-export.jpg)](docs/screenshots/plain-export.jpg)
 
 ### Organize your decks
 
