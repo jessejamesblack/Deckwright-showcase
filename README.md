@@ -111,6 +111,14 @@ Set **Upgrade budget** to **$0** to use only available cards from **Collection**
 | --- | --- |
 | [![Mutant Menace with a zero-dollar budget and a foil Pongify available in the Blue binder to replace Putrefy](docs/screenshots/upgrade-zero-swaps.jpg)](docs/screenshots/upgrade-zero-swaps.jpg) | [![Oblivion’s Hunger and Inspired Idea come from the Black and Blue binders. The planner shows three swaps selected and $0.00 to buy.](docs/screenshots/upgrade-zero-review.jpg)](docs/screenshots/upgrade-zero-review.jpg) |
 
+#### Compare card text before accepting a swap
+
+Expand **Compare card text** beneath a suggestion to read both cards. These two swaps from the $0 plan cost less mana to play, but each changes what the deck can do.
+
+| What can you remove? | How many creatures can you protect? |
+| --- | --- |
+| [![Expanded comparison of Putrefy and Pongify. Putrefy can destroy an artifact or a creature. Pongify targets only creatures and gives the controller a 3/3 Ape.](docs/screenshots/upgrade-text-removal.jpg)](docs/screenshots/upgrade-text-removal.jpg) | [![Expanded comparison of Inspiring Call and Oblivion’s Hunger. Inspiring Call protects all your creatures with +1/+1 counters. Oblivion’s Hunger protects one creature, even without a counter.](docs/screenshots/upgrade-text-protection.jpg)](docs/screenshots/upgrade-text-protection.jpg) |
+
 ## Architecture
 
 The React editor runs inventory checks and calculates opening-hand odds in the browser. Guests store drafts locally. Signed-in players can save to a private or shared workspace. Amazon Cognito issues the sign-in token, API Gateway validates it, and a Lambda function checks access to the selected workspace.
