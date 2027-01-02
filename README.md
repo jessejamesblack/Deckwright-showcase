@@ -87,9 +87,9 @@ In the builder, the symbols beside **Sultai** show this deck’s three colors. T
 
 ### Find a deck within budget
 
-Open the [Precon gallery](https://deckwright.cards/?guest=1&work=precons) to browse ready-made decks. On a phone, choose **More → Precons**. Search for `PIP` to see the four Fallout decks, then select **Mutant Menace** to see which cards you would need to buy. Each estimate uses the cards available for that deck. Saving a private copy leaves your inventory unchanged.
+Open the [Precon gallery](https://deckwright.cards/?guest=1&work=precons) to browse ready-made decks. On a phone, choose **More → Precons**. Search for `PIP` to see the four Fallout decks, then select **Mutant Menace** to see which cards you would need to buy. For missing cards, **Any printing** uses the lowest eligible price at your selected source across nonfoil, foil and etched finishes. Choose **Exact printing and finish** to price the original versions. Saving a private copy leaves your inventory unchanged.
 
-[![Precons selected in the workspace, with four Fallout decks showing their colors, missing copies and estimated costs](docs/screenshots/precon-gallery.jpg)](docs/screenshots/precon-gallery.jpg)
+[![Precons selected in the workspace, with four Fallout decks and an $80.91 estimate for all 100 Mutant Menace cards using Any printing](docs/screenshots/precon-gallery.jpg)](docs/screenshots/precon-gallery.jpg)
 
 ### Compare a deck with its original
 
